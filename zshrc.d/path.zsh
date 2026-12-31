@@ -1,8 +1,6 @@
-PATHS=(
-  "$HOME/.dotnet/tools"
-  "$HOME/.duckdb/cli/latest"
-)
+typeset -U path
 
-for target in "${PATHS[@]}"; do
-  [ -d "$target" ] && export PATH="$PATH:$target"
-done
+path+=(
+  "$HOME/.duckdb/cli/latest"(N-/)
+  "$HOME/.local/bin"(N-/)
+)

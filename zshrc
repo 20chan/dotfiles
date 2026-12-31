@@ -6,11 +6,7 @@ HISTSIZE=10000
 SAVEHIST=100000
 
 autoload -Uz compinit
-if [[ -n ~/.zcompdump(#qNmh-24) ]]; then
-  compinit -C
-else
-  compinit
-fi
+compinit
 
 zstyle ':completion:*' menu select
 zstyle ':completion:*' list-colors "${(@s.:.)LS_COLORS}"

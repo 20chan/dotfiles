@@ -1,3 +1,5 @@
+git_current_branch() { git branch --show-current; }
+
 alias g='git'
 
 alias ga='git add'
@@ -62,7 +64,6 @@ alias gfg='git ls-files | grep'
 alias gg='git gui citool'
 alias gga='git gui citool --amend'
 
-alias ggpur='ggu'
 alias ggpull='git pull origin "$(git_current_branch)"'
 alias ggpush='git push origin "$(git_current_branch)"'
 
@@ -92,7 +93,6 @@ alias glods="git log --graph --pretty='%Cred%h%Creset -%C(auto)%d%Creset %s %Cgr
 alias glola="git log --graph --pretty='%Cred%h%Creset -%C(auto)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --all"
 alias glog='git log --oneline --decorate --graph'
 alias gloga='git log --oneline --decorate --graph --all'
-alias glp="_git_log_prettily"
 
 alias gm='git merge'
 alias gmom='git merge origin/master'

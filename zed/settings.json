@@ -1,0 +1,57 @@
+{
+  "cli_default_open_behavior": "new_window",
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false,
+    "anthropic_retention": false
+  },
+  "buffer_line_height": {
+    "custom": 1.5
+  },
+  "buffer_font_weight": 300.0,
+  "buffer_font_family": "Maple Mono NR KR",
+  "terminal": {
+    "alternate_scroll": "on",
+    "font_weight": 300.0,
+    "font_size": 14.0,
+    "font_family": "Maple Mono NR KR"
+  },
+  "tab_size": 2,
+  "inlay_hints": {
+    "show_other_hints": true,
+    "show_background": false,
+    "show_value_hints": true,
+    "enabled": true
+  },
+  "ssh_connections": [
+    {
+      "host": "home",
+      "args": [],
+    }
+  ],
+  "project_panel": {
+    "dock": "left",
+  },
+  "outline_panel": {
+    "dock": "left",
+  },
+  "collaboration_panel": {
+    "button": false,
+    "dock": "left",
+  },
+  "agent": {
+    "dock": "right",
+    "favorite_models": [],
+    "model_parameters": [],
+  },
+  "git_panel": {
+    "dock": "left",
+  },
+  "ui_font_size": 16,
+  "buffer_font_size": 16.0,
+  "theme": {
+    "mode": "system",
+    "light": "cnd-light",
+    "dark": "cnd-dark",
+  }
+}
